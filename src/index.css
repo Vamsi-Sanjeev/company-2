@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-inter text-[#6B7280] bg-[#F9FAFB];
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-poppins font-semibold text-[#0F172A];
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#2563EB] text-white px-6 py-3 rounded-xl font-semibold font-inter hover:bg-[#1D4ED8] transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-[#2563EB] border-2 border-[#2563EB] px-6 py-3 rounded-xl font-semibold font-inter hover:bg-[#EFF6FF] transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg;
+  }
+
+  .section-gradient {
+    @apply bg-gradient-to-br from-[#EFF6FF] via-white to-[#FAF5FF];
+  }
+
+  .container-custom {
+    @apply max-w-container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-spacing {
+    @apply py-8 md:py-16;
+  }
+
+  .card-base {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100;
+  }
+}
